@@ -26,7 +26,7 @@ char pass[] = "88888888";
 #define LIGHT 25          // DEN
 #define FAN   26          // QUAT
 
-/******** ENCODER EC11 ********/
+/******** ENCODER HW-040 ********/
 #define ENC_CLK 18
 #define ENC_DT  19
 #define ENC_SW  23
@@ -196,7 +196,7 @@ void saveSettings()
   prefs.putBool("auto",  autoMode);
 }
 
-// chi dong bo che do AUTO/MANUAL len app (nguong chi chinh bang EC11)
+// chi dong bo che do AUTO/MANUAL len app (nguong chi chinh bang HW-040)
 void syncSettingsToBlynk()
 {
   if(!Blynk.connected()) return;
